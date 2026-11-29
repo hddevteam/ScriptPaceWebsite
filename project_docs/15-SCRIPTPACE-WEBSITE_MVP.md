@@ -4,15 +4,15 @@
 - Product: 稿随 / ScriptPace
 - Repository: `https://github.com/hddevteam/ScriptPaceWebsite`（公开 Pages 发布仓库：`https://github.com/scriptpace/scriptpace.github.io`，默认生产源：`https://scriptpace.github.io`）
 - Hosting: GitHub Pages
-- Status: Deployed live to `https://scriptpace.github.io` (`main`, `2026-11-26`); inclusive video-recording workflow, content-aware Voice Follow, studio visual craft, timecode / local MCP integration, human editorial copy, and trial-forward pricing validated (`SEO 100.0/100`, `Lighthouse 100`)
+- Status: Ultra (`DEV-016`) officially released (`2026-11-29`); bilingual website updated with live Ultra built-in layered capture, timecode JSON, local MCP, App Store trial/purchase CTAs, updated OG cards, and full 4-offer `SoftwareApplication` JSON-LD (`SEO 100.0/100`, `Lighthouse 100`)
 - Source content: `/Users/ming/projects/scriptpace/project_docs/11-DEV-010-SCRIPTPACE_COMMERCIAL_LAUNCH_MVP.md`、`/Users/ming/projects/scriptpace/project_docs/12-APP-STORE-LISTING-COPY.md`、`/Users/ming/projects/scriptpace/project_docs/14-SCRIPTPACE-SCREENSHOT-STORYBOARD.md`、`/Users/ming/projects/scriptpace/project_docs/23-DEV-016-MACOS_SCREEN_RECORDING_MVP.md`
 
 ## 1. Outcome
 
 让**视频创作者、课程讲师、产品演示者、OPC（One-Person Company，一人公司）与内容团队**在第一次打开稿随官网时，在一个简洁、可信、有演播室质感且平实易读的静态网站中完成四件事：
 
-1. 一眼看懂稿随如何围绕同一份讲稿串联**拍前顺稿排练、贴镜头语音跟随实拍（按内容跟进、口令重录、跨段跳跃）与镜头外遥控**，并了解计划推出的内置录屏如何让日常工作的 Mac 直接锁定窗口开拍、导出分层素材包与逐词时间码，或通过**本地 MCP** 衔接 **Codex / GitHub Copilot / Claude** 辅助初剪与标注；
-2. 清晰看到**免费试用低门槛入口**（现已上架的 Pro 提供 **7 天免费试用**，即将推出的年度 Ultra 提供 **1 个月免费试用**），同时准确区分当前可用能力与即将发布的 Ultra 录屏归档能力（`DEV-016`）；
+1. 一眼看懂稿随如何围绕同一份讲稿串联**拍前顺稿排练、贴镜头语音跟随实拍（按内容跟进、口令重录、跨段跳跃）、镜头外手动跨段遥控**，以及**现已正式发布的 Ultra 内置录屏**如何让日常工作的 Mac 直接锁定窗口开拍、导出分层素材包与逐词时间码，或通过**本地 MCP** 衔接 **Codex / GitHub Copilot / Claude** 辅助初剪与标注；
+2. 清晰看到**免费试用低门槛入口**（Pro 提供 **7 天免费试用**，年度 Ultra 提供 **1 个月免费试用**，另提供 Ultra 永久买断），同时清楚区分 Pro（提词与多端遥控）与 Ultra（包含全部 Pro + Mac 内置分层录屏与导出归档，`DEV-016`）的权益边界；
 3. 通过搜索“Mac 提词器 / 视频录制提词 / 录课提词 / Mac teleprompter for video recording”等真实场景词准确找到对应语言的页面，并在社交分享时获得清晰的预览卡片；
 4. 在遇到使用问题或需要查看隐私与条款信息时找到可靠入口。
 
@@ -61,29 +61,29 @@
 
 首页面向**广泛的视频录制人群（口播创作者、讲师、产品/研发演示者、OPC 一人公司以及有专业剪辑分工的内容团队）**，以深浅交替的节奏（深色演播室首屏 → 浅色提词与多端实拍 → 深色演播室录屏与 MCP 高潮区 → 突出免费试用的价格区）组织叙事：
 
-- **Hero（直视镜头自然发挥，突出 7 天免费试用）**：
-  - 眉标点出 **`面向口播视频、课程讲授与软件演示`** / **`For talking-head videos, courses, and product demos`**，不使用中圆点 `·` 罗列词组，首屏不引入 Pro/Ultra 等级代号。
-  - 主标题为“直视镜头自然发挥，讲稿顺着声音推进。” / “Speak naturally on camera. Your script follows along.”，搭配三条无中圆点拼接的短胶囊、主行动按钮 **`免费试用 7 天` / `Start 7-Day Free Trial`**，以及首屏试用微文案（说明 Mac 与 iPhone 版现已上架 App Store，新订阅享 7 天免费试用、随时可取消）。
+- **Hero（直视镜头自然发挥，突出免费试用）**：
+  - 眉标点出 **`面向口播视频、课程讲授与软件演示`** / **`For talking-head videos, courses, and product demos`**，不使用中圆点 `·` 罗列词组，首屏按钮不强塞内部代号，而在试用微文案中自然点明 Pro 7 天与年度 Ultra 1 个月免费试用。
+  - 主标题为“直视镜头自然发挥，讲稿顺着声音推进。” / “Speak naturally on camera. Your script follows along.”，搭配三条无中圆点拼接的短胶囊、主行动按钮 **`免费开启试用` / `Start Free Trial`**，以及首屏试用微文案（说明 Mac 与 iPhone 版现已上架 App Store，Pro 享 7 天免费试用、年度 Ultra 享 1 个月免费试用、随时可取消）。
   - 首屏主视觉采用带暗色高光舞台外框的**双语成对真实 Mac 桌面录制场景截图**（日间 `.aqua` 提词窗 + 录制面板悬浮于深色演示课件之上）。
 - **Core teleprompter highlight（`#teleprompter` 语音跟随提词与转录复盘）**：
   - 用平实正向的创作者表达取代“是底气，不是枷锁”式 AI 对仗腔：**“带着准备好的讲稿上镜，想到好例子随时展开聊。”** / **“Step on camera prepared, then speak freely in your own rhythm.”**
   - 四步卡片串联 `01 听顺语感`、`02 离线排练`、`03 跟着声音走`、`04 现场发挥与复盘`（其中 `04` 直接承接 `03` 的内容匹配、口令重录与跨段跳跃能力），下方紧接中英文成对的 **`08-mac-transcript-comparison`（只读语音转录并排对照）** 真实截图验证拍后复盘能力。
 - **Current multi-device story（`#pro` 自动跟随与手动跨段快调灵活配合）**：明确区分主次关系——**日常推进交给 Mac 贴镜头语音自动跟读**；当用户想**大范围调整讲授顺序、一次跳过多个段落，或语音跟随偶发没跟上时**，镜头外的 iPhone Remote 与免费配套 Apple Watch 提供灵活的**手动快速调位能力**，点选目标段落或旋动表冠即可让语音跟随从新位置接着往下走。三端截图严格遵循 `Mac > iPhone > Watch` 真实物理尺寸比例。
-- **Video recording use cases（`#scenarios` 常见视频录制场景）**：覆盖三类高频实拍场景（口播视频与个人 IP、在线课程与企业内训、软件演示与 AI 辅助后期），全部采用正向直白表达与两条 `✓` 要点。
-- **Upcoming Mac recording（`#recording` 即将推出：分层录屏、时间码与本地 MCP，深色演播室高潮区块）**：采用 `section--dark section--studio` 深色舞台呈现日间 **Export Editor** 真实截图，主标题直白易懂（**“分层素材自带时间码，剪辑与 AI 直接接手。”** / **“Layered media and timecodes ready for NLEs and AI assistants.”**），展开三大核心价值：
+- **Video recording use cases（`#scenarios` 常见视频录制场景）**：覆盖三类高频实拍场景（口播视频与个人 IP、在线课程与企业内训、软件演示与 AI 辅助后期），既支持外接相机/OBS 提词实拍，也支持直接开启内置 Mac 分层录屏，全部采用正向直白表达与两条 `✓` 要点。
+- **Built-in Mac recording（`#recording` Ultra 现已发布：分层录屏、时间码与本地 MCP，深色演播室高潮区块）**：采用 `section--dark section--studio` 深色舞台呈现日间 **Export Editor** 真实截图，主标题直白易懂（**“分层素材自带时间码，剪辑与 AI 直接接手。”** / **“Layered media and timecodes ready for NLEs and AI assistants.”**），展开三大核心价值：
   - **01 主力电脑直接开拍**：内置全屏、单窗口、选定区域、仅音频与仅摄像头模板及预置（含可选 `48 kHz / 24-bit Apple Lossless` 麦克风），正在工作的日常 Mac 选好窗口预置即可同步提词开录并按讲稿自动建夹归档（支持同夹管理外部导入成片，移除列表项不会删除外部原文件）。
   - **02 分层素材与同步字幕**：支持非破坏性重调人像画中画、主体抠像与鼠标点击高亮，既可一键合成成片，也可导出时间零点对齐的多层素材包（纯净屏幕、透明人像、独立音轨与同步 `.srt`）进入 Final Cut、Premiere 或 DaVinci。
   - **03 时间码与本地 MCP**：内置本地 stdio MCP（`--mcp`），经本地目录显式授权后，**Codex、GitHub Copilot、Claude** 等工具可直接读取录制记录、讲稿转录、`.srt` 与逐词时间码 JSON，辅助定位口误重录、生成章节标记与触发预置导出（严守本地隐私边界，不上传媒体，也不后台静默启停录制）。
-- **Pricing（`#plans` 突出免费试用，降低决策门槛）**：标题围绕先试后买展开（“先免费试用拍几条，顺手再决定留哪套方案” / “Try it free on real shoots before you pay”，严禁把内部 PRD 合规元话术印在页面上）。在顶栏（`免费试用` / `Try Free`）、首屏主按钮与微文案（`免费试用 7 天`）、价格卡片醒目试用胶囊（Pro 月度 `$1.99/月`、年度 `$15.99/年` 突出 **7 天免费试用** 与独立试用按钮；**主推 `推荐 / Recommended` 的年度 Ultra `$29.99/年` 突出上线享 1 个月免费试用**；永久买断 `$89.99` 标明买断无续费）及页尾行动区统一强化试用动力，并在底部如实说明随时可取消及 Ultra 即将发布状态。
-- **Privacy promise（本地优先承诺）**：标题使用自然用户表达（“本地优先，讲稿与音视频留在你的设备上”，不写“把……边界说清楚”等内部文档措辞）；无需应用账号，说明 Voice Follow/练习语音不保存为原始麦克风音频，而内置录制（即将发布）将音视频与导入成片保存在本地 Mac、不上传稿随服务器。
+- **Pricing（`#plans` 突出免费试用，降低决策门槛）**：标题围绕先试后买展开（“先免费试用录几条视频，顺手再决定留哪套方案” / “Try it free on real shoots before you pay”）。在顶栏（`免费试用` / `Try Free`）、首屏主按钮与微文案、价格卡片醒目试用胶囊与 App Store 直达按钮（Pro 月度 `$1.99/月`、年度 `$15.99/年` 突出 **7 天免费试用**；**主推 `推荐 / Recommended` 的年度 Ultra `$29.99/年` 突出含 1 个月免费试用及主色按钮**；永久买断 `$89.99` 标明买断无续费并提供 App Store 购买按钮）及页尾行动区统一强化试用动力，并在底部如实说明自动续期规则、同一订阅组限享一次入门优惠以及 Mac 内置屏幕录制仅适用于 Mac。
+- **Privacy promise（本地优先承诺）**：标题使用自然用户表达（“本地优先，讲稿与音视频留在你的设备上”）；无需应用账号，说明 Voice Follow/练习语音不保存为原始麦克风音频，而内置录制将音视频与导入成片保存在本地 Mac、不上传稿随服务器。
 - **去 AI 腔调与扫读友好型文案规范（Human Editorial & Scannability Budget）**：
   - **禁用中圆点 `·` 拼接腔与修辞性否定对比句**：页面标题、眉标、胶囊、卡片标签与正文禁止频繁用 `·` 机械罗列词组；消除“是……不是……”“告别……”“不必……”“不用另备……”等 AI 高频否定对仗句式，改用平实、直接、正向的创作者口吻（仅在必要的功能与隐私事实边界处保留客观说明，如“不包含内置 Mac 屏幕录制”“不保存原始音频”）。
   - **控制阅读负担**：首页只保留核心结论、短胶囊标签（`.hero__chips`）与 `✓` 极短要点列表（`.story__points` / `.scenario-card__points` / `.price-card__list`），单段正文不超过 2 行；详细编解码规格下沉至 `features.html#recording` 承接。
 - **Footer & Navigation**：顶部主导航、移动菜单与页脚统一提供功能、**价格与试用（`#plans` / `index.html#plans`）**、支持、语言切换（保留当前页内 `#hash` 锚点位置）与 **`免费试用` / `Try Free`** App Store 入口；当前页面导航具备明确的 `[aria-current="page"]` 视觉高亮，所有页内锚点具备防粘性顶栏遮挡的 `scroll-margin-top`；功能页首屏提供三阶段快速跳转胶囊条。
 
-#### 3.1.1 与竞品的差异点（内部定位草案）
+#### 3.1.1 与竞品的差异点（2026-11-25 预发布内部定位快照，历史存档）
 
-**核对日期：2026-11-25。** 以下依据竞品官方公开页面和稿随当前产品/MVP 文档整理，用于指导网站叙事，不是全市场功能审计。竞品页面未提到某项能力，不能据此推断其产品一定不支持该能力。
+**核对日期：2026-11-25（注：`DEV-016` Ultra 已于 `2026-11-29` 正式上架，以下保留当时的竞品核对上下文；当前线上规范以 3.1 ~ 9 节正式版口径为准）。** 以下依据竞品官方公开页面和稿随产品文档整理，用于指导网站叙事，不是全市场功能审计。竞品页面未提到某项能力，不能据此推断其产品一定不支持该能力。
 
 **核心定位**
 
@@ -139,9 +139,9 @@ DEV-016 完成并发布后，用户可以直接在稿随内选择显示器、窗
    - **Voice Follow 基于内容跟进、重录与跨段跳跃**：提词器基于讲稿内容实时识别推进，停顿思考或围绕稿件展开即兴发挥时稳稳守位，接回原稿或跨段跳跃时自动跟进，说出重录口令即可直接回退重拍。
    - **iPhone Remote 手动模式与大范围调位**：扫码镜像整篇讲稿；当实拍中需要一次跨越多个段落、临时重构讲授顺序，或语音跟随偶发没跟上时，在镜头外直接点选目标段落即可让语音跟随从新起点继续推进。
    - **Apple Watch 免费配套快调**：站立讲授或双手操作键盘演示时，转动 Digital Crown 或轻点腕上按钮即可随手校准当前语音跟随段落。
-3. **阶段三 · 计划推出 · 分层录屏、逐词时间码 JSON 与本地 MCP 工作流（计划随 Ultra 上线）**
+3. **阶段三 · 分层录屏、逐词时间码 JSON 与本地 MCP 工作流（Ultra 现已发布）**
    - **内置模板与采集预置 · 主力电脑直接开拍**：支持全屏、单窗口、选定区域，以及仅音频、仅摄像头录制，支持保存采集预置与可选 `48 kHz / 24-bit Apple Lossless` 麦克风采集；不用专门腾出录屏电脑，正在干活的工作 Mac 锁定窗口即可同步启动采集与提词推进，支持录中暂停剔除与多条本地 Take 连续录制。
-   - **非破坏性重调、分层素材包、逐词时间码 JSON 与本地 MCP**：拍完可在内置 Export Editor 中非破坏性调整摄像头画中画（圆形/矩形/方形/镜像/四角位置）、主体背景抠像、鼠标指针显隐与点击高亮；配合网页兼容、ProRes 422 高画质、HEVC 透明通道等内置及自定义导出预置，既可直接合成单一影片，也可导出时间轴零点对齐的**分层素材包**（纯净无遮挡屏幕画面轨、透明通道人像轨、独立 24-bit/无损音轨、同步 `.srt` 字幕与逐词时间码 JSON），同时提供内置**本地 stdio MCP（`--mcp`）**，让 **Codex、GitHub Copilot、Claude** 等工具在本地显式目录授权下读取录制记录、讲稿转录、`.srt` 与逐词时间码 JSON，辅助定位口误重录、生成章节/粗剪标注或触发预置导出；所有原始素材与外部导入的生产成片（标注 `导入` / `Imported`，移除列表项绝不删除外部原文件）自动归入同名讲稿文件夹管理。文案保持诚实的“计划推出 / 即将推出 / Coming soon”口径。
+   - **非破坏性重调、分层素材包、逐词时间码 JSON 与本地 MCP**：拍完可在内置 Export Editor 中非破坏性调整摄像头画中画（圆形/矩形/方形/镜像/四角位置）、主体背景抠像、鼠标指针显隐与点击高亮；配合网页兼容、ProRes 422 高画质、HEVC 透明通道等内置及自定义导出预置，既可直接合成单一影片，也可导出时间轴零点对齐的**分层素材包**（纯净无遮挡屏幕画面轨、透明通道人像轨、独立 24-bit/无损音轨、同步 `.srt` 字幕与逐词时间码 JSON），同时提供内置**本地 stdio MCP（`--mcp`）**，让 **Codex、GitHub Copilot、Claude** 等工具在本地显式目录授权下读取录制记录、讲稿转录、`.srt` 与逐词时间码 JSON，辅助定位口误重录、生成章节/粗剪标注或触发预置导出；所有原始素材与外部导入的生产成片（标注 `导入` / `Imported`，移除列表项绝不删除外部原文件）自动归入同名讲稿文件夹管理。
 
 公开网站不得声称自动改稿、云端写作、云端历史、完美识别、练习模式原始音频归档或单独购买 Apple Watch。发布版本不公开宣传源文件编辑能力。
 
@@ -149,12 +149,12 @@ DEV-016 完成并发布后，用户可以直接在稿随内选择显示器、窗
 
 支持页包含：
 
-- 快速开始：下载、打开 Mac、导入讲稿、将浮动窗放在摄像头附近、扫码连接 Remote，以及**如何配合外部相机/OBS/录屏软件直接投入当前视频拍摄**。
-- Mac：提词器、朗读、Voice Follow、转录对照回看，并明确内置录屏及按讲稿自动归档/成片导入工作台即将发布；发布后的购买权益以 App Store 页面为准。
-- iPhone Remote：配对、连接、上一段/下一段、实拍即兴表达后的错位恢复。
+- 快速开始：下载、打开 Mac、导入讲稿、将浮动窗放在摄像头附近、扫码连接 Remote，以及**如何使用内置屏幕录制预置或配合外部相机/OBS/录屏软件投入视频拍摄**。
+- Mac：提词器、朗读、Voice Follow、转录对照回看，以及 Ultra 内置录屏、按讲稿自动归档/成片导入工作台与本地 MCP。
+- iPhone Remote：配对、连接、手动跨段快调、实拍即兴表达后的快速调位。
 - Apple Watch：免费配套关系、Digital Crown、上一段/下一段。
-- 购买与恢复：月度/年度 Pro（仅限提词、练习与多端遥控，不含内置屏幕录制）、即将开放购买的年度/永久买断 Ultra、同一 Apple Account、Universal Purchase 和 Restore Purchases。
-- 常见问题（同时服务长尾支持与 `FAQPage` 搜索展现）：内置屏幕录制当前是否可用、当前如何配合相机/其他录屏工具拍视频、Remote 未连接排查、实拍中段落错位如何无声恢复、跨设备恢复购买、练习语音与录制媒体的本地隐私边界。
+- 购买与恢复：月度/年度 Pro（7 天免费试用，仅限提词、练习与多端遥控，不含内置屏幕录制）、现已上架的年度 Ultra（1 个月免费试用）与 Ultra 永久买断、同一订阅组限享一次入门优惠、Mac 录屏仅限 Mac 的平台边界、同一 Apple Account、Universal Purchase 和 Restore Purchases。
+- 常见问题（同时服务长尾支持与 `FAQPage` 搜索展现）：Pro 与 Ultra 的区别及内置屏幕录制开启方式、如何配合相机/其他录屏工具拍视频、Remote 未连接排查、实拍中即兴发挥或跳段如何配合、跨设备恢复 Pro/Ultra 购买、练习语音与录制媒体的本地隐私边界。
 - 联系支持：可点击的支持邮箱和版本/设备信息请求说明。
 
 Support URL 必须能让用户找到真实的联系方式，并与 App Store Connect 中配置的 Support URL 保持一致。
@@ -165,7 +165,7 @@ Support URL 必须能让用户找到真实的联系方式，并与 App Store Con
 
 - 收集或不收集哪些数据。
 - 脚本和练习转录的本地处理边界。
-- 麦克风与媒体保存边界：明确区分 **Voice Follow 与语音练习不会保存原始麦克风音频**，而未来版本若用户主动使用内置屏幕/摄像头/音频录制，其主动录制的源素材仅保存在用户本地 Mac（如本地录制目录）直至用户自行删除，绝不上传至稿随自建服务器。在 DEV-016 正式上架前同步完成隐私条款与 App Store 隐私申报核对。
+- 麦克风与媒体保存边界：明确区分 **Voice Follow 与语音练习不会保存原始麦克风音频**，而用户主动使用内置屏幕/摄像头/音频录制或导入生产视频时，相关录制源素材、导入引用与导出文件仅保存在用户本地 Mac（从列表移除导入项不会删除外部原文件），也不通过内置本地 MCP 上传到外部服务器，绝不上传至稿随自建服务器。
 - App Store、StoreKit 和系统语音服务的角色。
 - 数据保留、删除和用户咨询路径。
 - 不使用应用账号、广告追踪或自建遥测服务的事实；如发布前实现发生变化，必须先更新文本和 App Store 隐私申报。
@@ -212,13 +212,13 @@ Support URL 必须能让用户找到真实的联系方式，并与 App Store Con
 - **中文核心场景词**：`Mac 提词器`、`语音跟随提词器`、`视频录制提词器`、`口播提词软件`、`录课提词器`、`Mac 录屏提词`、`iPhone 遥控提词器`、`Apple Watch 控制提词器`。
 - **英文核心场景词**：`Mac teleprompter app`、`voice-following teleprompter`、`voice-activated teleprompter for Mac`、`teleprompter for video recording`、`teleprompter for course & screen recording`、`Apple Watch teleprompter remote`。
 - **关键页面元数据基准**：
-  - `zh-hans/index.html` Title：`稿随 ScriptPace — Mac 语音跟随提词器，支持口播、录课与屏幕演示`
-  - `en/index.html` Title：`ScriptPace — Voice-Following Mac Teleprompter for Video & Course Recording`
-  - `zh-hans/features.html` Title：`稿随功能 — Mac 悬浮提词、语音声控跟读、iPhone/Watch 遥控与录屏计划`
-  - `en/features.html` Title：`ScriptPace Features — Mac Floating Teleprompter, Voice Follow, Remote & Screen Recording Plan`
-  - `zh-hans/support.html` Title：`使用支持与常见问题 — 稿随 ScriptPace Mac 视频提词与遥控指南`
-  - `en/support.html` Title：`Support & FAQ — ScriptPace Mac Teleprompter & Remote Setup Guide`
-  - 凡在标题或描述中提及录屏能力，描述文本必须明确“内置 Mac 屏幕与音频录制即将推出 / coming soon”，避免搜索摘要产生功能已上线的误导。
+  - `zh-hans/index.html` Title：`稿随 ScriptPace — Mac 语音跟随提词器，支持口播、录课与分层屏幕录制`
+  - `en/index.html` Title：`ScriptPace — Voice-Following Mac Teleprompter & Layered Screen Recorder`
+  - `zh-hans/features.html` Title：`稿随功能 — Mac 悬浮提词、语音声控跟读、分层录屏与本地 MCP`
+  - `en/features.html` Title：`ScriptPace Features — Mac Floating Teleprompter, Voice Follow, Layered Capture & Local MCP`
+  - `zh-hans/support.html` Title：`使用支持与常见问题 — 稿随 ScriptPace Mac 视频提词与录屏指南`
+  - `en/support.html` Title：`Support & FAQ — ScriptPace Mac Teleprompter & Screen Recording Guide`
+  - 标题与描述直接反映已正式发布的语音跟随提词、内置分层录屏、时间码与本地 MCP 能力，禁止残留“即将推出 / coming soon”预热字样。
 
 ### 6.2 双语索引、`canonical`、`hreflang` 与站点地图
 
@@ -241,7 +241,7 @@ Support URL 必须能让用户找到真实的联系方式，并与 App Store Con
 
 ### 6.4 结构化数据（Schema.org JSON-LD）
 
-- **首页 `SoftwareApplication`**：中英文首页分别内嵌本地化 JSON-LD，声明 `name`、`applicationCategory: "VideoApplication"`、`operatingSystem: "macOS, iOS, watchOS"`、`url`、`downloadUrl`、`screenshot` 及**当前已上架的 Pro 订阅 `offers`**。在 Ultra 正式上架 App Store 前，不得将未开放购买的 Ultra 价格写入结构化数据 `Offer`，以免违反搜索引擎富结果规范。
+- **首页 `SoftwareApplication`**：中英文首页分别内嵌本地化 JSON-LD，声明 `name`、`applicationCategory: "VideoApplication"`、`operatingSystem: "macOS, iOS, watchOS"`、`url`、`downloadUrl`、`screenshot` 及**全部已上架的四档 App Store `offers`（月度 Pro `$1.99`、年度 Pro `$15.99`、年度 Ultra `$29.99`、Ultra 永久买断 `$89.99`）**。
 - **支持页 `FAQPage`**：中英文 `support.html` 内嵌与页面可见 `<details><summary>` 问答完全一致的 `FAQPage` JSON-LD，提升长尾使用与排障问题的搜索展现。
 
 ## 7. Technical boundary
@@ -266,14 +266,14 @@ And when a crawler reads `/` without executing session redirects, it still finds
 
 Given a visitor opens either localized home page
 When the visitor reads the hero, video use cases, and recording workflow sections
-Then the page explains how ScriptPace supports natural on-camera and walkthrough delivery today (alongside cameras or external recorders) before introducing subscription tiers
-And clearly separates currently available prompting/practice/Remote capabilities from upcoming built-in Mac recording (`DEV-016` capture + Export Editor + SRT subtitles)
-And presents matching real product screenshots and the same release status in both languages without AI concept illustrations.
+Then the page explains how ScriptPace supports natural on-camera and walkthrough delivery (alongside cameras/external recorders or built-in Mac layered capture) before introducing subscription tiers
+And showcases live built-in Mac recording (`DEV-016` capture + Export Editor + SRT subtitles + word-timing JSON + local MCP) alongside prompting, practice, and Remote control
+And presents matching real product screenshots and consistent live availability in both languages without AI concept illustrations.
 
 ### Scenario C: Stage-based features and symmetric locale screenshots
 
 Given a visitor opens the features page
-When the visitor reads the pre-shoot rehearsal, live prompting/Remote control, and upcoming Mac recording stages
+When the visitor reads the pre-shoot rehearsal, live prompting/Remote control, and built-in Mac layered capture & local MCP stages
 Then every stage uses authentic, uncut screenshots whose UI language, script text, and captions match the page locale 1:1
 And no Chinese page falls back to an English text placeholder card or unlocalized artwork
 And Apple Watch is described as a free companion without a separate purchase.
@@ -299,19 +299,19 @@ When the page loads and the user navigates with touch or keyboard
 Then content and screenshots remain readable without horizontal overflow, cropped UI edges, or layout shift (`width`/`height` declared on all images)
 And focus indicators, semantic headings, alt text, and reduced-motion behavior remain available.
 
-### Scenario G: Upcoming recording release status
+### Scenario G: Live Pro & Ultra plan boundaries
 
-Given a visitor sees the built-in screen-recording feature, script-organized Export Editor preview, or Ultra plan
+Given a visitor sees the built-in screen-recording feature, script-organized Export Editor workspace, or pricing plans
 When the visitor reads the home, features, or support page
-Then the page clearly marks built-in recording and Ultra plans as coming soon (`即将发布` / `Coming soon`, avoiding negative `尚未发布` / `not yet available` phrasing)
-And distinguishes current Pro pricing (prompting & Remote only, excluding screen recording) from upcoming Ultra pricing without implying an unannounced availability date.
+Then the page presents built-in Mac layered capture, timecode JSON, and local MCP as live Ultra capabilities with zero stale "coming soon" phrasing
+And clearly distinguishes Pro pricing (7-day free trial; prompting & Remote, excluding built-in screen recording) from Ultra pricing (1-month free trial on Annual Ultra plus one-time Ultra Lifetime; Mac screen recording available on Mac only).
 
 ### Scenario H: Bilingual SEO, social preview, and structured data
 
 Given a search engine crawler or social-platform link unfurler fetches any public page
 When it inspects `<head>`, `/robots.txt`, and `/sitemap.xml`
 Then every page exposes valid self-referencing `canonical`, paired `zh-Hans`/`en`/`x-default` `hreflang`, localized video-workflow `<title>` and `<meta description>`, and complete Open Graph / Twitter `1200×630` card tags
-And localized home and support pages contain valid `SoftwareApplication` (current Pro offers only) and `FAQPage` JSON-LD matching visible page text.
+And localized home and support pages contain valid `SoftwareApplication` (all four live Pro and Ultra offers: `$1.99`, `$15.99`, `$29.99`, `$89.99`) and `FAQPage` JSON-LD matching visible page text.
 
 ## 9. Validation
 
@@ -319,7 +319,7 @@ And localized home and support pages contain valid `SoftwareApplication` (curren
 - Test Chinese and English root routing in a browser with changed language preferences, plus non-redirect crawler inspection of `/`.
 - Test mobile, tablet, and desktop widths in Chrome; confirm zero CLS and no `object-fit: cover` truncation on product UI screenshots.
 - Verify 1:1 screenshot symmetry across `zh-Hans` and `en` against the storyboard and `DEV-016` UI; reject AI concept illustrations and mixed-language placeholder cards in `scripts/check-responsive-assets.py`.
-- Enforce automated SEO & metadata checks in `scripts/check-site.py`: single `<h1>`, `canonical`, `hreflang` (`zh-Hans`, `en`, `x-default`), `og:title`/`og:description`/`og:image`/`og:url`, `twitter:card`, `img[width][height]`, and valid JSON-LD parsing without unpublished Ultra `Offer` entries.
+- Enforce automated SEO & metadata checks in `scripts/check-site.py`: single `<h1>`, `canonical`, `hreflang` (`zh-Hans`, `en`, `x-default`), `og:title`/`og:description`/`og:image`/`og:url`, `twitter:card`, `img[width][height]`, zero stale pre-launch wording, and valid `SoftwareApplication` JSON-LD containing all four live Pro and Ultra `Offer` entries (`$1.99`, `$15.99`, `$29.99`, `$89.99`).
 - Run `scripts/check-links.py` and fail on missing local assets, missing `og:image` files, or broken internal links.
 - Run Lighthouse for accessibility, performance, SEO, and best practices.
 - Verify the GitHub Pages deployment URL (`https://scriptpace.github.io`) and all localized/legal/support routes after publishing.
@@ -345,7 +345,10 @@ The implementation is recorded in:
 - `2026-11-26` (timecode / local MCP, human editorial voice & trial-forward increment):
   - Replaced obscure compressed jargon with plain creator phrasing and added verified `.srt`, word-timing JSON, and local stdio MCP (`--mcp`) workflow details for **Codex, GitHub Copilot, and Claude** rough-cut/marker assistance;
   - Removed all 75+ middle-dot (`·`) phrase chains and rhetorical negative-contrast AI tropes across all 11 HTML routes;
-  - Spotlighted the **7-day free trial** on Pro and **1-month free trial** on Annual Ultra across navigation (`价格与试用` / `免费试用`), Hero CTAs + trial note, pricing trial badges/buttons, and bottom CTA bands.
+  - Spotlighted the **7-day free trial** on Pro and **1-month free trial** on Annual Ultra across navigation (`价格与试用` / `免费试用`), Hero CTAs + trial note, pricing trial badges/buttons, and bottom CTA bands;
+- `2026-11-29` (Ultra `DEV-016` official launch website update):
+  - Updated all 11 bilingual routes (`/`, `/zh-hans/*`, `/en/*`), `<title>` / meta descriptions, `#recording`, `features.html`, `support.html` + `FAQPage` JSON-LD, and `privacy.html` from "即将推出 / Coming soon" to live Ultra availability;
+  - Activated App Store trial/purchase CTA buttons on Annual Ultra (`开启 1 个月免费试用` / `Start 1-month free trial`) and Ultra Lifetime (`前往 App Store 购买` / `Buy on the App Store`), added all four live `Offer` entries (`$1.99`, `$15.99`, `$29.99`, `$89.99`) to `SoftwareApplication` JSON-LD, regenerated `1200×630` `zh-Hans` / `en` Open Graph social cards, and updated `scripts/check-site.py` to reject stale pre-launch phrasing and enforce all four `Offer` prices.
 
 ### Check
 
@@ -373,11 +376,9 @@ Local & production deployment validation evidence (`2026-11-25` ~ `2026-11-26`):
 | 根路径 `/` 非重定向爬虫可读字符 / 内链数 | `117 字符 / 3 链接` | **`384 字符 / 9 链接`** | **+228% 文本 / 3× 内链** |
 | Lighthouse Accessibility（桌面 `/zh-hans/` & 移动 `/en/features.html`） | `95 / 100`（36 处对比度与命名违规） | **`100 / 100`（0 违规）** | **+5 分（清零违规）** |
 
-Remaining external release gate: App Store record public visibility once the listing is approved and released (`DEV-016` Ultra `Offer` entries stay excluded from `SoftwareApplication` JSON-LD until Ultra is live on the App Store).
-
 ### Act
 
-Retain `python3 scripts/check-site.py --production`, `check-links.py`, and `check-responsive-assets.py` as mandatory CI gates in `.github/workflows/pages.yml`. Once the App Store listing goes public and `DEV-016` ships, update the release status badges and add Ultra `Offer` entries to `SoftwareApplication` JSON-LD to match live App Store entitlements.
+Retain `python3 scripts/check-site.py --production`, `check-links.py`, and `check-responsive-assets.py` as mandatory CI gates in `.github/workflows/pages.yml`, enforcing all four live Pro and Ultra `SoftwareApplication` `Offer` entries and rejecting stale pre-launch wording.
 
 ## 11. Retrospective
 

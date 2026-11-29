@@ -35,10 +35,23 @@ FORBIDDEN_ALL_PAGE_PATTERNS = (
     "尚未在当前版本开放",
     "尚未在 app store 上架",
     "暂未开放",
+    "即将推出",
+    "即将发布",
+    "即将上线",
+    "即将加入",
+    "计划推出",
+    "计划随",
+    "未来版本",
     "not yet available",
     "not available yet",
     "not listed on the app store yet",
     "not available in the current release",
+    "coming soon",
+    "upcoming",
+    "launches soon",
+    "releasing soon",
+    "arriving soon",
+    "in future releases",
     "把当前可用权益",
     "把练习语音与录制素材的边界说清楚",
     "把产品边界说清楚",
@@ -158,9 +171,13 @@ def validate_seo_and_images(path: Path, parser: PageParser, errors: list[str]) -
                 continue
             if payload.get("@type") != "SoftwareApplication":
                 errors.append(f"{relative}: expected SoftwareApplication JSON-LD")
-            raw_offers = json.dumps(payload.get("offers", []))
-            if "29.99" in raw_offers or "89.99" in raw_offers:
-                errors.append(f"{relative}: JSON-LD offers must not list unpublished Ultra pricing")
+            offers = payload.get("offers", [])
+            offer_prices = {str(item.get("price", "")) for item in offers if isinstance(item, dict)}
+            expected_prices = {"1.99", "15.99", "29.99", "89.99"}
+            if offer_prices != expected_prices:
+                errors.append(
+                    f"{relative}: expected SoftwareApplication offers {sorted(expected_prices)}, got {sorted(offer_prices)}"
+                )
 
     if relative.as_posix() in ("zh-hans/support.html", "en/support.html"):
         if not parser.jsonld_blocks:

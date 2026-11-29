@@ -700,6 +700,17 @@ body[data-locale="zh-Hans"] .hero h1 {
   color: var(--white);
   box-shadow: 0 10px 22px -8px rgba(164, 75, 43, 0.5);
 }
+.price-card--featured .price-card__btn {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--white);
+  box-shadow: 0 10px 22px -10px rgba(164, 75, 43, 0.45);
+}
+.price-card--featured .price-card__btn:hover {
+  background: var(--accent-dark);
+  border-color: var(--accent-dark);
+  color: var(--white);
+}
 .price-card__meta-note { display: inline-flex; align-items: center; min-height: 36px; padding: 4px 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font-size: 12px; font-weight: 600; }
 
 .cta-band { text-align: center; }
